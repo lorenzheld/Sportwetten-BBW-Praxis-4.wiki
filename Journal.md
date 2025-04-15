@@ -1,0 +1,2 @@
+# 08.04.2025 - Grundfunktionen der API erstellt
+Heute habe ich die Grundfunktionen der UserAPI erstellt. Die API enthält momentan ID, Benutzername und Passwort. Im UserController habe ich GET-, POST- und DELETE-MAPPING definiert. Im UserService habe ich die Funktionen getUsers, getUserById, createUser und deleteUser erstellt.
