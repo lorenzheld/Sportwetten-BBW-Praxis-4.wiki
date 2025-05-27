@@ -14,3 +14,6 @@ Projects:
 * Issues erstellt
 * Projects 
 * Journal angefangen
+
+# 27.05.2025
+NewBet.jsx gemacht, mann kann spiele von der API fetchen und sie werden schön dargestellt. Es gibt auch einen button wo man wetten kann, aber dieser macht bis jetzt nur eine konsolenausgabe.
